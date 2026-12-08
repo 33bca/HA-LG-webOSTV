@@ -49,6 +49,10 @@ After installation, add the integration through the Home Assistant UI:
 3. Search for "LG webOS TV Classic"
 4. Follow the setup wizard to pair with your TV
 
+## Requirements
+
+- Home Assistant **2026.12.0 or newer** (the code base is synced with the official integration at [2026.12.1](https://github.com/home-assistant/core/tree/2026.12.1/homeassistant/components/webostv))
+
 ## Features
 
 This integration provides all the features of the official webOS TV integration:
@@ -59,7 +63,9 @@ This integration provides all the features of the official webOS TV integration:
 - Send custom commands
 - Sound output selection
 - Notifications
-- Device automation triggers (turn on)
+- Device automation triggers (turn on), including the new trigger UI (`triggers.yaml`)
+- Screen on/off switch entity (disabled by default)
+- Reconfiguration of the host from the integration entry
 
 ## Important Notes
 
