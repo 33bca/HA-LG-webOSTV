@@ -4,9 +4,14 @@ turn_on:
       required: false
       selector:
         device:
-          integration: webostv_classic
+          filter:
+            - integration: webostv_classic
+          multiple: true
     entity_id:
       required: false
       selector:
         entity:
-          integration: webostv_classic
+          filter:
+            - domain: media_player
+              integration: webostv_classic
+          multiple: true
