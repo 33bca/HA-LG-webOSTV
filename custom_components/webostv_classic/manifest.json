@@ -1,13 +1,13 @@
 {
   "domain": "webostv_classic",
   "name": "LG webOS TV Classic",
-  "codeowners": ["@loryanstrant"],
+  "codeowners": ["@33bca"],
   "config_flow": true,
   "dependencies": ["ssdp"],
-  "documentation": "https://github.com/loryanstrant/HA-LG-webOSTV",
+  "documentation": "https://github.com/33bca/HA-LG-webOSTV",
   "integration_type": "device",
   "iot_class": "local_push",
-  "issue_tracker": "https://github.com/loryanstrant/HA-LG-webOSTV/issues",
+  "issue_tracker": "https://github.com/33bca/HA-LG-webOSTV/issues",
   "loggers": ["aiowebostv"],
   "requirements": ["aiowebostv>=2.0.1"],
   "ssdp": [

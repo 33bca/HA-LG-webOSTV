@@ -1,14 +1,14 @@
 # LG webOS TV Classic
 
 [![HACS](https://img.shields.io/badge/HACS-Custom-41BDF5?style=flat-square)](https://github.com/hacs/integration)
-[![Release](https://img.shields.io/github/v/release/loryanstrant/HA-LG-webOSTV?style=flat-square)](https://github.com/loryanstrant/HA-LG-webOSTV/releases)
-[![Release date](https://img.shields.io/github/release-date/loryanstrant/HA-LG-webOSTV?style=flat-square)](https://github.com/loryanstrant/HA-LG-webOSTV/releases)
-[![Downloads](https://img.shields.io/github/downloads/loryanstrant/HA-LG-webOSTV/total?style=flat-square)](https://github.com/loryanstrant/HA-LG-webOSTV/releases)
-[![License](https://img.shields.io/github/license/loryanstrant/HA-LG-webOSTV?style=flat-square)](LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/loryanstrant/HA-LG-webOSTV?style=flat-square)](https://github.com/loryanstrant/HA-LG-webOSTV/commits)
-[![Stars](https://img.shields.io/github/stars/loryanstrant/HA-LG-webOSTV?style=flat-square)](https://github.com/loryanstrant/HA-LG-webOSTV/stargazers)
+[![Release](https://img.shields.io/github/v/release/33bca/HA-LG-webOSTV?style=flat-square)](https://github.com/33bca/HA-LG-webOSTV/releases)
+[![Release date](https://img.shields.io/github/release-date/33bca/HA-LG-webOSTV?style=flat-square)](https://github.com/33bca/HA-LG-webOSTV/releases)
+[![Downloads](https://img.shields.io/github/downloads/33bca/HA-LG-webOSTV/total?style=flat-square)](https://github.com/33bca/HA-LG-webOSTV/releases)
+[![License](https://img.shields.io/github/license/33bca/HA-LG-webOSTV?style=flat-square)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/33bca/HA-LG-webOSTV?style=flat-square)](https://github.com/33bca/HA-LG-webOSTV/commits)
+[![Stars](https://img.shields.io/github/stars/33bca/HA-LG-webOSTV?style=flat-square)](https://github.com/33bca/HA-LG-webOSTV/stargazers)
 
-[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=loryanstrant&repository=HA-LG-webOSTV&category=integration)
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=33bca&repository=HA-LG-webOSTV&category=integration)
 
 An alternative implementation of the LG webOS TV integration for Home Assistant with classic availability behavior.
 
@@ -29,7 +29,7 @@ This custom component restores the **classic behavior** where:
 2. Click on "Integrations"
 3. Click the three dots in the top right corner
 4. Select "Custom repositories"
-5. Add `https://github.com/loryanstrant/ha-lg-webostv` as the repository URL
+5. Add `https://github.com/33bca/ha-lg-webostv` as the repository URL
 6. Select "Integration" as the category
 7. Click "Add"
 8. Search for "LG webOS TV Classic" and install it
